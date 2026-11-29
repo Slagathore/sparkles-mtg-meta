@@ -1,5 +1,5 @@
 {
- "mtgjson": "5.3.0+20261124",
+ "mtgjson": "5.3.0+20261127",
  "sets": {
   "10e": {
    "bytes": 19306,
@@ -67,6 +67,18 @@
    "printings": 306,
    "refs": 638,
    "sha256": "3a35e80e0498689dc5e3ba1bda9c2bff9dd0abdf218eaf4d86d8175018092234",
+   "types": [
+    "default",
+    "starter"
+   ]
+  },
+  "4bb": {
+   "bytes": 14669,
+   "entries": 741,
+   "file": "4bb.json.gz",
+   "printings": 378,
+   "refs": 741,
+   "sha256": "87817445a60b88b9680aa1e0fe18ba4c834654ffec10c4061363deb7814e26fa",
    "types": [
     "default",
     "starter"
@@ -811,6 +823,18 @@
    "sha256": "323a6972a469c7b2c03eb9bca772e378e31c2b12e70d7b36c47f7fdff9dc9800",
    "types": [
     "draft"
+   ]
+  },
+  "fbb": {
+   "bytes": 11933,
+   "entries": 638,
+   "file": "fbb.json.gz",
+   "printings": 306,
+   "refs": 638,
+   "sha256": "9281abcaed42a1bf7c22ace56e25e75cb8e9d75927a35c7efed70520f4c845e1",
+   "types": [
+    "default",
+    "starter"
    ]
   },
   "fdn": {
@@ -3087,11 +3111,11 @@
   }
  },
  "totals": {
-  "bytes": 4498959,
-  "entries": 300657,
-  "refs": 300657,
-  "resolved": 300657,
-  "sets": 206,
+  "bytes": 4525561,
+  "entries": 302036,
+  "refs": 302036,
+  "resolved": 302036,
+  "sets": 208,
   "unresolved": 0
  },
  "v": 1
