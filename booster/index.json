@@ -1,5 +1,5 @@
 {
- "mtgjson": "5.3.0+20261127",
+ "mtgjson": "5.3.0+20261204",
  "sets": {
   "10e": {
    "bytes": 19306,
@@ -2175,12 +2175,12 @@
    ]
   },
   "sld": {
-   "bytes": 24213,
-   "entries": 2194,
+   "bytes": 24529,
+   "entries": 2208,
    "file": "sld.json.gz",
-   "printings": 354,
-   "refs": 2194,
-   "sha256": "c87589b1ee911db9ae4f21912c16dee610849f0eb24f976d22551361ffa4864c",
+   "printings": 360,
+   "refs": 2208,
+   "sha256": "30806966b0ad5f0c501a0577813791019d6f98ce21ee0c9f31f22489a29baa02",
    "types": [
     "baseball-signed",
     "blueprint-mk1",
@@ -2191,6 +2191,8 @@
     "bonus-adventures-of-the-little-witch",
     "bonus-aether-drifters",
     "bonus-alien-auroras",
+    "bonus-allies-and-enemies-of-eternia",
+    "bonus-allies-and-enemies-of-eternia-foil",
     "bonus-animar-and-friends",
     "bonus-arcade-racers",
     "bonus-artist-series-johannes-voss",
@@ -2313,6 +2315,7 @@
     "bonus-nature-is-adorable",
     "bonus-notebook-genius",
     "bonus-now-on-vhs",
+    "bonus-oddlands",
     "bonus-oishii-tokens",
     "bonus-omens-of-chaos",
     "bonus-ornithological-studies",
@@ -2336,6 +2339,7 @@
     "bonus-rule-the-room",
     "bonus-saturday-morning-dandd",
     "bonus-saturday-morning-dandd-foil-drop",
+    "bonus-secret-gallery-atlanta",
     "bonus-secret-lair-high-class-of-87",
     "bonus-secret-lair-x-brain-dead-creatures",
     "bonus-secret-lair-x-brain-dead-lands",
@@ -3111,10 +3115,10 @@
   }
  },
  "totals": {
-  "bytes": 4525561,
-  "entries": 302036,
-  "refs": 302036,
-  "resolved": 302036,
+  "bytes": 4525877,
+  "entries": 302050,
+  "refs": 302050,
+  "resolved": 302050,
   "sets": 208,
   "unresolved": 0
  },
