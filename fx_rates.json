@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "base": "EUR",
   "rates": {
-    "USD": 1.0801
+    "USD": 1.0865
   },
-  "observedAt": "2026-12-04",
+  "observedAt": "2026-12-07",
   "source": "ECB euro reference rate",
   "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-  "generatedAt": "2026-12-05T08:31:06.823172+00:00"
+  "generatedAt": "2026-12-08T08:31:57.069618+00:00"
 }
