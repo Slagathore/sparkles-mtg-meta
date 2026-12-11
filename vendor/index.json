@@ -4,18 +4,18 @@
  "shardCount": 256,
  "ckUrls": true,
  "totals": {
-  "printings": 107502,
-  "tcg": 104412,
+  "printings": 107506,
+  "tcg": 104416,
   "tcgE": 1218,
   "ck": 89522,
   "ckF": 63881,
   "ckE": 1161,
-  "mcm": 103341,
+  "mcm": 103345,
   "ckUrl": 89522,
   "ckUrlF": 63881,
   "ckUrlE": 1161,
   "conflicts": 0,
-  "bytes": 6352112,
+  "bytes": 6352253,
   "largest": 28309
  },
  "shards": {
@@ -25,9 +25,9 @@
    "printings": 430
   },
   "01": {
-   "bytes": 25316,
-   "sha256": "84e6164351c80df76fe3fa24aa04eeed93615eb21abfd10aaa2a9b1e34b57610",
-   "printings": 424
+   "bytes": 25355,
+   "sha256": "d12827bb6a6eddec7fb3aa1ee9860a2a5740bd18d6e2b54fa9a9c12bdf884116",
+   "printings": 425
   },
   "02": {
    "bytes": 24930,
@@ -295,8 +295,8 @@
    "printings": 413
   },
   "37": {
-   "bytes": 23418,
-   "sha256": "6bb0933f21db667e2eec51d4b0664757970d8e45e88ccd74d66ff1c56209c264",
+   "bytes": 23417,
+   "sha256": "a32561f0581e1810a362d2993550146cc1052537a669f9a305f2cac5bbd98929",
    "printings": 399
   },
   "38": {
@@ -345,9 +345,9 @@
    "printings": 423
   },
   "41": {
-   "bytes": 24114,
-   "sha256": "5d9be9a35564196d6b897679c98b79c90e8e53d91d1cd6cfae2494573541ad7b",
-   "printings": 412
+   "bytes": 24150,
+   "sha256": "ddac1a869e4c78b4b09d95fc689a22a2d92315490589be9f0d3e852ec36940c7",
+   "printings": 413
   },
   "42": {
    "bytes": 26047,
@@ -425,9 +425,9 @@
    "printings": 403
   },
   "51": {
-   "bytes": 23466,
-   "sha256": "eb3e554dc6c2c64e5bb3c0dea72335a3e38b9df12cc0aa41cc44b9ab414566e3",
-   "printings": 403
+   "bytes": 23499,
+   "sha256": "3f8d04ba5a0cc4af82c47b4ae2dfad69b732fa297cec9fdea4c0d9417dd0d78f",
+   "printings": 404
   },
   "52": {
    "bytes": 24544,
@@ -780,9 +780,9 @@
    "printings": 406
   },
   "98": {
-   "bytes": 26930,
-   "sha256": "7cf90f9433a6c9b344de9eaffe7a1aa11dbf389a7361ffd8dfe72e6e2d330c5a",
-   "printings": 453
+   "bytes": 26964,
+   "sha256": "293d39386f1107b06910a29394692a172671f397ad300f38564de968390313a2",
+   "printings": 454
   },
   "99": {
    "bytes": 25634,
