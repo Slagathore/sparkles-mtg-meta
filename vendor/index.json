@@ -5,7 +5,7 @@
  "ckUrls": true,
  "totals": {
   "printings": 107506,
-  "tcg": 104416,
+  "tcg": 104418,
   "tcgE": 1218,
   "ck": 89522,
   "ckF": 63881,
@@ -15,7 +15,7 @@
   "ckUrlF": 63881,
   "ckUrlE": 1161,
   "conflicts": 0,
-  "bytes": 6352253,
+  "bytes": 6352264,
   "largest": 28309
  },
  "shards": {
@@ -375,8 +375,8 @@
    "printings": 394
   },
   "47": {
-   "bytes": 24392,
-   "sha256": "3c9450fffaf99459d21c39ab54efa5800b6858042b91382b78e46837a5e1173d",
+   "bytes": 24400,
+   "sha256": "6fa357dc82a7bf267350b6f0061e15e4aa13777c8723ec5914fc489f7cc20d86",
    "printings": 413
   },
   "48": {
@@ -1120,8 +1120,8 @@
    "printings": 437
   },
   "dc": {
-   "bytes": 24178,
-   "sha256": "6635ecf1c9a06e1457b3e3abb86f1a59bc43b4b0da1162cdd71015b97ecc0c3f",
+   "bytes": 24181,
+   "sha256": "26a824a9a630205da5ef422f99392f02d06bb3207fb73e8ed83998a87281c11b",
    "printings": 407
   },
   "dd": {
