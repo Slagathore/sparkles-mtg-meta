@@ -1,5 +1,5 @@
 {
- "mtgjson": "5.3.0+20261218",
+ "mtgjson": "5.3.0+20261220",
  "sets": {
   "10e": {
    "bytes": 19306,
@@ -882,12 +882,12 @@
    ]
   },
   "fra": {
-   "bytes": 40712,
-   "entries": 13604,
+   "bytes": 40821,
+   "entries": 13606,
    "file": "fra.json.gz",
-   "printings": 668,
-   "refs": 13604,
-   "sha256": "c9ab9b785f26907d6a7465b07c7a2354aa091b0fccf4f540182332bff7bd9a4b",
+   "printings": 670,
+   "refs": 13606,
+   "sha256": "b910bcbbc1e947d84e19a080a23dc708d0c75c1a734ac9f62bea588b7a0b1a54",
    "types": [
     "collector",
     "play",
@@ -1506,12 +1506,12 @@
    ]
   },
   "mbc": {
-   "bytes": 97029,
+   "bytes": 97005,
    "entries": 2527,
    "file": "mbc.json.gz",
    "printings": 2346,
    "refs": 2527,
-   "sha256": "557dba21de1fa8b5ac17dd3a8e858d0de3a1042ce53ccf72439ba1eeb056efae",
+   "sha256": "3e81e4eb4554dc466d4661bca29bafc7dc032430660a9ecfc075ff21de2b6b8b",
    "types": [
     "draft"
    ]
@@ -2465,23 +2465,23 @@
    ]
   },
   "slz": {
-   "bytes": 14170,
-   "entries": 726,
+   "bytes": 14772,
+   "entries": 743,
    "file": "slz.json.gz",
-   "printings": 363,
-   "refs": 726,
-   "sha256": "96f4b11468b5fcc6e961a0c3c7148b4a44918264c9eba0168a941a414214d388",
+   "printings": 380,
+   "refs": 743,
+   "sha256": "fe6d340d94affdf499333bafa9445a607ee62b00cce5db8938d0030aa18dfb54",
    "types": [
     "default"
    ]
   },
   "snc": {
-   "bytes": 45245,
-   "entries": 5012,
+   "bytes": 45295,
+   "entries": 5013,
    "file": "snc.json.gz",
-   "printings": 967,
-   "refs": 5012,
-   "sha256": "edc60f6cdc1a236c4d10dfb63c3acd2e6ef847e590be7328a1476f1902b9eda9",
+   "printings": 968,
+   "refs": 5013,
+   "sha256": "c720686a31f76bc16cdd7185fe8423626616121a3345c7296cadb2f4cea6c92b",
    "types": [
     "arena",
     "collector",
@@ -2796,12 +2796,12 @@
    ]
   },
   "trk": {
-   "bytes": 38024,
-   "entries": 2339,
+   "bytes": 38179,
+   "entries": 2344,
    "file": "trk.json.gz",
-   "printings": 813,
-   "refs": 2339,
-   "sha256": "6c4cef60bcd62b05f37cc89115c4c8bf09801263e813d45e695f95885a4bda65",
+   "printings": 818,
+   "refs": 2344,
+   "sha256": "4a90cb39b893eb2c37d96828b5eac3329d2534eef9ce052449afc6b216f33050",
    "types": [
     "collector",
     "play",
@@ -3115,10 +3115,10 @@
   }
  },
  "totals": {
-  "bytes": 4525876,
-  "entries": 302050,
-  "refs": 302050,
-  "resolved": 302050,
+  "bytes": 4526768,
+  "entries": 302075,
+  "refs": 302075,
+  "resolved": 302075,
   "sets": 208,
   "unresolved": 0
  },
