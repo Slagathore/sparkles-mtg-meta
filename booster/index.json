@@ -1,5 +1,5 @@
 {
- "mtgjson": "5.3.0+20261220",
+ "mtgjson": "5.3.0+20261221",
  "sets": {
   "10e": {
    "bytes": 19306,
@@ -1506,12 +1506,12 @@
    ]
   },
   "mbc": {
-   "bytes": 97005,
+   "bytes": 97020,
    "entries": 2527,
    "file": "mbc.json.gz",
    "printings": 2346,
    "refs": 2527,
-   "sha256": "3e81e4eb4554dc466d4661bca29bafc7dc032430660a9ecfc075ff21de2b6b8b",
+   "sha256": "1aa0e5f537c6c60cc738328fee108264cc308be9fd88932a207198d86d4423a4",
    "types": [
     "draft"
    ]
@@ -3115,7 +3115,7 @@
   }
  },
  "totals": {
-  "bytes": 4526768,
+  "bytes": 4526783,
   "entries": 302075,
   "refs": 302075,
   "resolved": 302075,
