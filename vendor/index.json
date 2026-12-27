@@ -4,8 +4,8 @@
  "shardCount": 256,
  "ckUrls": true,
  "totals": {
-  "printings": 107537,
-  "tcg": 104443,
+  "printings": 107538,
+  "tcg": 104444,
   "tcgE": 1218,
   "ck": 89994,
   "ckF": 63917,
@@ -15,7 +15,7 @@
   "ckUrlF": 63917,
   "ckUrlE": 1161,
   "conflicts": 0,
-  "bytes": 6366582,
+  "bytes": 6366610,
   "largest": 28343
  },
  "shards": {
@@ -300,9 +300,9 @@
    "printings": 399
   },
   "38": {
-   "bytes": 23949,
-   "sha256": "bddf09701c965687cd7e798ced07511383f89d7885c65812bfa9b5862fb34267",
-   "printings": 404
+   "bytes": 23977,
+   "sha256": "1a9730af1369f4a4f5b5406ac41277035627e8be03d1b6fc563e017b1b1a94e3",
+   "printings": 405
   },
   "39": {
    "bytes": 23379,
