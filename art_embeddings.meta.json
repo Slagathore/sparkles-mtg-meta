@@ -1,14 +1,14 @@
 {
   "version": 1,
   "dims": 128,
-  "rows": 119744,
+  "rows": 119747,
   "model": "mobilenet_v3_large-contrastive-phone-v1",
   "model_sha256": "683c7b6e852c6917fe451640ff659539f3a2424c99abc68f66d402ae02bd889b",
   "auto_sim": 0.9479663372039795,
   "prompt_sim": 0.8709273934364319,
-  "built_at": "2026-12-27T08:36:57Z",
-  "index_sha256": "48267b8e19a76fcf225dba9677b5a53a3406ac1305896e1e33e193bf22d8c766",
-  "embedded_rows": 119578,
+  "built_at": "2026-12-28T08:38:07Z",
+  "index_sha256": "94a4800c27f56ddb38f8ec5c363f7dcc85cc925b2f2f68f2e8e894f4b2611244",
+  "embedded_rows": 119581,
   "preprocess": "resize 224x224 bilinear, RGB 0..1, ImageNet mean/std inside the graph",
   "model_precision": "fp32",
   "validation": {
