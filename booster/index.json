@@ -1,5 +1,5 @@
 {
- "mtgjson": "5.3.0+20261221",
+ "mtgjson": "5.3.0+20270101",
  "sets": {
   "10e": {
    "bytes": 19306,
@@ -25,24 +25,24 @@
    ]
   },
   "2x2": {
-   "bytes": 25222,
+   "bytes": 25084,
    "entries": 1479,
    "file": "2x2.json.gz",
    "printings": 577,
    "refs": 1479,
-   "sha256": "ea0d528a469c51a80615fff65278835f92e8136db6b451056043e7bcf9745d15",
+   "sha256": "e446da2516cd8c12e89b8197f49bd964c3b0fdfec9f3bc4a11ebdce797a3fe28",
    "types": [
     "collector",
     "draft"
    ]
   },
   "2xm": {
-   "bytes": 17883,
+   "bytes": 17851,
    "entries": 1237,
    "file": "2xm.json.gz",
    "printings": 382,
    "refs": 1237,
-   "sha256": "235c1ed74fba1f892ad5aa787cc8873fe87c82e3768420bcffe5202d95b7f2ac",
+   "sha256": "8b09f873f69c96c8a7ad91bc303a54dc0e11e68eb665fd625cb39a80267b018f",
    "types": [
     "box-topper",
     "draft",
@@ -2175,12 +2175,12 @@
    ]
   },
   "sld": {
-   "bytes": 24529,
+   "bytes": 24534,
    "entries": 2208,
    "file": "sld.json.gz",
    "printings": 360,
    "refs": 2208,
-   "sha256": "30806966b0ad5f0c501a0577813791019d6f98ce21ee0c9f31f22489a29baa02",
+   "sha256": "566ab571ae389bd9ad182516036ab57d302ed7ebe146ff1619d86061e1446258",
    "types": [
     "baseball-signed",
     "blueprint-mk1",
@@ -3115,7 +3115,7 @@
   }
  },
  "totals": {
-  "bytes": 4526783,
+  "bytes": 4526618,
   "entries": 302075,
   "refs": 302075,
   "resolved": 302075,
